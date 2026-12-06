@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; form-action 'self'">
+<title>Mariam Kouma – Femme d’affaires & élégance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#top" class="logo">Mariam <span class="grad">Kouma</span></a>
+<nav><a class="l" href="#catalogue">Boutique</a><a class="l" href="#apropos">À propos</a><a class="l" href="#demande">Commander</a>
+<button id="adbtn" class="btn s o">🔒 Espace privé</button>
+<a class="btn g s" href="https://wa.me/22390083124?text=Bonjour%20Mariam%20Kouma" target="_blank" rel="noopener">WhatsApp</a></nav></header>
+
+<div class="hero" id="top"><div class="blob" style="width:300px;height:300px;background:#c8962e;top:-80px;left:-60px"></div><div class="blob" style="width:340px;height:340px;background:#8e2a5a;bottom:-120px;right:-80px;animation-delay:-4s"></div>
+<small>Bamako · Mali</small><h1>Une femme <em class="grad">entreprenante</em>, une élégance sans limite</h1>
+<p>Tissus, mode, bijoux et beauté sélectionnés par Mariam Kouma. Commandez ou réservez, et parlez-lui directement sur WhatsApp.</p>
+<div class="row"><a class="btn" href="#catalogue">Découvrir la boutique</a><a class="btn g" href="https://wa.me/22390083124?text=Bonjour%20Mariam%20Kouma" target="_blank" rel="noopener">💬 Ouvrir WhatsApp</a></div></div>
+<div class="mq"><div>★ QUALITÉ PREMIUM ★ LIVRAISON RAPIDE ★ SERVICE PERSONNALISÉ ★ MARIAM KOUMA ★ QUALITÉ PREMIUM ★ LIVRAISON RAPIDE ★ SERVICE PERSONNALISÉ ★ MARIAM KOUMA ★ QUALITÉ PREMIUM ★ LIVRAISON RAPIDE ★ SERVICE PERSONNALISÉ ★ MARIAM KOUMA </div></div>
+
+<section id="catalogue" class="rv"><h2>La <span class="grad">boutique</span></h2><p class="sub" id="demo"></p><div class="cats" id="cats"></div><div class="grid" id="grid"></div></section>
+
+<section id="apropos" class="rv"><h2>Mariam Kouma</h2><p class="sub" style="max-width:60ch">Entrepreneure passionnée, Mariam sélectionne chaque article avec exigence pour sublimer les femmes. [Texte provisoire : à personnaliser avec votre histoire.]</p></section>
+
+<section id="demande" class="rv"><h2 style="text-align:center">Votre <span class="grad">demande</span></h2><p class="sub" style="text-align:center">Elle est enregistrée et envoyée sur le WhatsApp de Mariam.</p>
+<form class="box" id="f" novalidate><div class="tabs"><button type="button" class="on" data-m="Commande">Commander</button><button type="button" data-m="Réservation">Réserver</button></div>
+<label>Article ou service<select id="prod"></select></label>
+<div class="two"><label>Prénom<input id="pn" autocomplete="given-name" maxlength="60"></label><label>Nom<input id="nm" autocomplete="family-name" maxlength="60"></label></div>
+<div class="two"><label>Téléphone<input id="tel" type="tel" placeholder="+223 …" maxlength="18"></label><label id="dl">Date souhaitée<input id="dt" type="date"></label><label id="ql">Quantité<input id="qt" type="number" min="1" max="100" value="1"></label></div>
+<label>Informations complémentaires<textarea id="nt" rows="3" maxlength="500" placeholder="Taille, couleur, adresse de livraison…"></textarea></label>
+<input id="hp" class="hide" tabindex="-1" autocomplete="off"><p class="err" id="err"></p><button class="btn g" type="submit">💬 Envoyer sur WhatsApp</button></form>
+<div class="box ok hide" id="done"></div></section>
+
+<footer><div class="logo">Mariam Kouma</div><p>WhatsApp : <a href="https://wa.me/22390083124" target="_blank" rel="noopener" style="color:#f3d48a">+223 90 08 31 24</a></p><p style="font-size:.85rem;opacity:.7">© 2026 Mariam Kouma. Tous droits réservés.</p></footer>
+<a class="wa" href="https://wa.me/22390083124?text=Bonjour%20Mariam%20Kouma" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 2.2 17.7L1 23l5.4-1.4A11.8 11.8 0 0 0 20.5 3.5zM12 21.5a9.5 9.5 0 0 1-4.8-1.3l-.4-.2-3.2.8.9-3.1-.2-.4a9.5 9.5 0 1 1 7.7 4.2zm5.2-7.1c-.3-.1-1.700-.8-1.900-.9s-.5-.1-.7.1l-.9 1.100c-.2.200-.3.200-.6.100a7.800 7.800 0 0 1-3.900-3.400c-.3-.5.300-.5.900-1.600.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.600 3.600 0 0 0-1.100 2.700 6.200 6.200 0 0 0 1.300 3.300 14.200 14.200 0 0 0 5.500 4.800c2 .8 2.800.9 3.800.7a3.200 3.200 0 0 0 2.100-1.500 2.600 2.600 0 0 0 .2-1.500c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<div id="adm"><div style="display:flex;justify-content:space-between;align-items:center"><h2>Espace <span class="grad">Mariam</span></h2><button class="btn s o" id="adx">✕ Fermer</button></div>
+<div class="tb hide" id="tb"><button class="btn s" data-t="req">Demandes</button><button class="btn s o" data-t="prd">Produits</button><button class="btn s o" data-t="sta">Statistiques</button><button class="btn s o" data-t="out">Déconnexion</button></div><div id="atab"></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="script.js"></script>
+</body></html>

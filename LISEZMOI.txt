@@ -1,0 +1,11 @@
+MARIAM KOUMA – MISE EN LIGNE (depuis un téléphone)
+1. supabase.com > New project (mot de passe fort).
+2. SQL Editor > coller tout schema.sql > Run.
+3. Authentication > Users > Add user : votre e-mail + mot de passe FORT (cocher Auto confirm).
+4. SQL Editor : insert into admins (user_id) select id from auth.users where email = 'VOTRE_EMAIL';
+5. Authentication > Sign In / Providers > Email : désactiver "Allow new users to sign up".
+6. Settings > API : copiez "Project URL" et la clé "anon public". Collez-les en haut de script.js (CFG).
+   Ne copiez JAMAIS la clé service_role.
+7. Mettez index.html, style.css, script.js dans le même dossier sur Netlify (netlify.com/drop), Vercel ou GitHub Pages.
+8. Sécurité : seule la personne dans la table "admins" peut lire les demandes ou modifier les produits.
+   Même si quelqu'un modifie le code dans son navigateur, la base refuse (règles RLS).
